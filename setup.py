@@ -7,7 +7,7 @@ setup(
     install_requires=[
         'click==7.1.2',
         'nose==1.3.7',
-        'pytest==5.4.3',
+        'pytest==9.0.3',
     ],
     entry_points='''
         [console_scripts]
